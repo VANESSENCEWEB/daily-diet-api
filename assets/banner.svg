@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-label="Daily Diet API">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0f2a22"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#34d399" stop-opacity=".35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.ring{transform-origin:170px 125px;animation:spin 14s linear infinite}
+.glow{transform-origin:170px 125px;animation:pulse 3s ease-in-out infinite}
+.leaf{transform-origin:170px 125px;animation:bob 3s ease-in-out infinite}
+.title{animation:rise 9s .1s infinite both}
+.sub{animation:rise 9s .45s infinite both}
+.chip{}
+.c0{animation:chip 9s 0.90s infinite both}.c1{animation:chip 9s 1.05s infinite both}.c2{animation:chip 9s 1.20s infinite both}.c3{animation:chip 9s 1.35s infinite both}.c4{animation:chip 9s 1.50s infinite both}.c5{animation:chip 9s 1.65s infinite both}.c6{animation:chip 9s 1.80s infinite both}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(.9);opacity:.6}50%{transform:scale(1.08);opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes rise{0%{opacity:0;transform:translateY(12px)}8%,92%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes chip{0%{opacity:0;transform:translateY(8px)}6%,90%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="960" height="250" rx="18" fill="url(#bg)"/>
+<circle class="glow" cx="170" cy="125" r="95" fill="url(#glow)"/>
+<g class="ring"><circle cx="170" cy="125" r="70" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="6 10" opacity=".7"/></g>
+<circle cx="170" cy="125" r="54" fill="#111c2e" stroke="#1f3b4d" stroke-width="2"/>
+<circle cx="170" cy="125" r="40" fill="none" stroke="#1e3a4a" stroke-width="2"/>
+<g class="leaf">
+<path d="M170 98 C 196 104 200 134 172 152 C 146 136 148 106 170 98 Z" fill="#34d399"/>
+<path d="M171 104 L 171 150" stroke="#0b1220" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M171 120 L 182 112 M171 132 L 160 124" stroke="#0b1220" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g class="title"><text x="330" y="112" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#e2e8f0">Daily Diet <tspan fill="#34d399">API</tspan></text></g>
+<g class="sub"><text x="332" y="150" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8">Controle de dieta diária · refeições, sessão por cookie e métricas<tspan class="cursor" fill="#34d399"> ▍</tspan></text></g>
+<g class="chip c0"><rect x="330.0" y="176" width="85.4" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="372.7" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">Node.js</text></g><g class="chip c1"><rect x="425.4" y="176" width="110.0" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="480.4" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">TypeScript</text></g><g class="chip c2"><rect x="545.4" y="176" width="85.4" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="588.1" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">Fastify</text></g><g class="chip c3"><rect x="640.8" y="176" width="60.8" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="671.2" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">Knex</text></g><g class="chip c4"><rect x="711.6" y="176" width="77.2" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="750.2" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">SQLite</text></g><g class="chip c5"><rect x="798.8" y="176" width="52.6" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="825.1" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">Zod</text></g><g class="chip c6"><rect x="861.4" y="176" width="77.2" height="28" rx="14" fill="#13293a" stroke="#1f3b4d"/><text x="900.0" y="195" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace" font-size="13" fill="#34d399">Vitest</text></g>
+</svg>
